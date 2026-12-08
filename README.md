@@ -1,114 +1,102 @@
 
-<h1 align="center">Hey there, I'm Ashmita Pandey 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Full Stack Developer | MERN Stack | Software Engineering Enthusiast
-</h3>
+# ASHMITA PANDEY
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Full+Stack+Development+%7C+MERN;Turning+Ideas+Into+Production-Ready+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
-</p>
+### `FULL STACK DEVELOPER` · `MERN STACK` · `CSE UNDERGRADUATE`
+
+Building software. Engineering solutions. Exploring technology.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,git,github,postman" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Ashmita-Pandey)
+![Focus](https://img.shields.io/badge/Focus-Full%20Stack%20Development-0A84FF?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
+
+</div>
 
 ---
 
-## `whoami` 
+### `01 / INTRODUCTION`
 
-```javascript
-const ashmita = {
-    name: "Ashmita Pandey",
-    role: "Full Stack Developer",
-    education: "3rd Year Computer Science Engineering Student",
-    specialization: "MERN Stack Development",
+I'm **Ashmita Pandey**, a third-year Computer Science Engineering student focused on Full Stack Web Development and software engineering.
 
-    technologies: {
-        frontend: ["HTML5", "CSS3", "JavaScript", "React.js"],
-        backend: ["Node.js", "Express.js"],
-        database: ["MongoDB"],
-        tools: ["Git", "GitHub", "Postman", "VS Code"]
-    },
+My development journey revolves around the **MERN ecosystem**, where I work across frontend interfaces, backend services, database integration, and complete application architecture.
 
-    developmentFocus: [
-        "Scalable Web Applications",
-        "RESTful API Development",
-        "Authentication & Authorization",
-        "Database Design & Optimization",
-        "Production-Oriented Architecture",
-        "Performance & Security"
-    ],
+Beyond building functional applications, I focus on understanding how software works in real-world environments — from API architecture and authentication to error handling, security, maintainability, and deployment.
 
-    mindset: "Building beyond tutorials, engineering real-world solutions."
-};
-```
+I aim to write code that is not just functional, but structured, reliable, and scalable.
 
-## ⚡ Technical Expertise
+---
 
-| Domain | Technologies & Concepts |
-|---|---|
-| Frontend | React.js, JavaScript, HTML5, CSS3, Responsive UI |
-| Backend | Node.js, Express.js, RESTful APIs, Middleware |
-| Database | MongoDB, Mongoose, Schema Design |
-| Authentication | JWT, Password Hashing, Role-Based Access |
-| Development | Git, GitHub, Postman, API Integration |
-| Engineering | MVC Architecture, Error Handling, Environment Configuration |
-| Deployment | Application Deployment, Production Configuration |
+### `02 / TECHNOLOGY STACK`
 
-## 🧠 Engineering Approach
+**LANGUAGES & FRONTEND**
 
-I focus on understanding the engineering behind applications, not just making them work.
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 
-- Designing modular and maintainable application architectures.
-- Developing secure REST APIs and backend services.
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+
+---
+
+### `03 / ENGINEERING FOCUS`
+
+| Area | Focus |
+|:---|:---|
+| Frontend Engineering | Component-based UI, responsive interfaces |
+| Backend Engineering | REST APIs, server-side logic, middleware |
+| Database Engineering | MongoDB, Mongoose, data modeling |
+| Application Security | Authentication, authorization, validation |
+| Software Architecture | MVC, modular code, maintainability |
+| Production Workflows | Error handling, environment configuration, deployment |
+
+---
+
+### `04 / BEYOND THE BASICS`
+
+Currently developing my understanding of production-oriented software engineering:
+
+- Designing structured and modular backend systems.
+- Building secure and maintainable REST APIs.
 - Implementing authentication and authorization workflows.
-- Structuring databases for efficient data management.
-- Managing application configuration and environment variables.
-- Implementing centralized error handling and input validation.
-- Integrating frontend and backend into complete applications.
-- Exploring deployment, optimization, and production workflows.
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,postman,vscode" />
-</p>
-
-## 📈 Current Focus
-
-```text
-01. Advanced MERN Stack Development
-02. Production-Level Backend Engineering
-03. Scalable Application Architecture
-04. Data Structures & Problem Solving
-05. System Design Fundamentals
-06. Building Real-World Full Stack Projects
-```
-
-## 💻 Developer Mindset
-
-> "Code is not just about making things work. It's about building
-> solutions that are scalable, maintainable, efficient, and reliable."
-
-I'm continuously working towards bridging the gap between academic
-computer science and industry-oriented software engineering.
-
-I believe in learning by building, improving through debugging,
-and growing through real-world engineering challenges.
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/Ashmita-Pandey">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Building. Breaking. Debugging. Learning. Repeating.</i>
-</p>
+- Managing database relationships and data validation.
+- Handling application errors and environment configurations.
+- Understanding deployment and scalable application architecture.
 
 ---
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ashmita-Pandey&label=Profile%20Views&color=36BCF7&style=flat" />
-</p>
+
+### `05 / CURRENT DIRECTION`
+
+```bash
+> Exploring       : Advanced MERN Development
+> Building       : Real-world Full Stack Applications
+> Strengthening  : Backend Engineering
+> Learning       : System Design & Software Architecture
+> Goal           : Industry-Ready Software Engineer
+```
+
+---
+
+<div align="center">
+
+### CONNECT / COLLABORATE
+
+Interested in technology, software engineering, and building meaningful products.
+
+**Let's build something worth using.**
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ashmita-Pandey&style=flat-square&color=0A84FF&label=PROFILE+VIEWS" />
+
+</div>
